@@ -19,7 +19,7 @@ test_cases:
     SFHEV_LOCK_FR: 0
   response: |-
     778100B62BC04BFFEBF
-    7782178005A0208AAAA
+    7782178000A0208AAAA
 - expected_values:
     SFHEV_BELT_RL: 0
     SFHEV_BELT_RM: 0

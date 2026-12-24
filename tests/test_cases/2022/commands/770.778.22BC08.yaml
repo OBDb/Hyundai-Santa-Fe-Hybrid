@@ -5,6 +5,12 @@ test_cases:
     SFHEV_TURN_R: 0
   response: |-
     778100B62BC08005790
+    77821BC0000001CAAAA
+- expected_values:
+    SFHEV_TURN_L: 0
+    SFHEV_TURN_R: 0
+  response: |-
+    778100B62BC08005790
     77821BC0000011CAAAA
 - expected_values:
     SFHEV_TURN_L: 0
@@ -12,3 +18,9 @@ test_cases:
   response: |-
     778100B62BC08005790
     77821BC0002001CAAAA
+- expected_values:
+    SFHEV_TURN_L: 0
+    SFHEV_TURN_R: 0
+  response: |-
+    778100B62BC08005790
+    77821BC0002011CAAAA

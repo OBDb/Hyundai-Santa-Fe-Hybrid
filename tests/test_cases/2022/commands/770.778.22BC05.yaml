@@ -4,7 +4,17 @@ test_cases:
     SFHEV_HAZARD_SW: 0
   response: |-
     778100B62BC050F1324
+    778210000000000AAAA
+- expected_values:
+    SFHEV_HAZARD_SW: 0
+  response: |-
+    778100B62BC050F1324
     778210000400000AAAA
+- expected_values:
+    SFHEV_HAZARD_SW: 80
+  response: |-
+    778100B62BC050F1324
+    778210050400000AAAA
 - expected_values:
     SFHEV_HAZARD_SW: 240
   response: |-

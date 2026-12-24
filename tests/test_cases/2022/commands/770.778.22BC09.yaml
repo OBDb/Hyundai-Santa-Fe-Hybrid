@@ -1,0 +1,14 @@
+command_id: 770.778.22BC09
+test_cases:
+- expected_values:
+    SFHEV_HL_HIGH: 0
+    SFHEV_HL_LOW: 0
+  response: |-
+    778100B62BC09301FCF
+    77821CC0000F000AAAA
+- expected_values:
+    SFHEV_HL_HIGH: 0
+    SFHEV_HL_LOW: 0
+  response: |-
+    778100B62BC09301FCF
+    77821CC0008F000AAAA

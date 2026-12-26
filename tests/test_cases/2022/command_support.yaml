@@ -31,6 +31,7 @@ supported_commands_by_ecu:
   - 7D4.7DC.220101:SFHEV_MDPS_MOTOR_CURRENT
   "7DF":
   - 7DF.0106
+  - 7DF.0110
   - 7DF.012F
   - 7DF.0134
   "7E0":

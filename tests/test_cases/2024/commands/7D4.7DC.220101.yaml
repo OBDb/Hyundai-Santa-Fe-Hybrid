@@ -1,6 +1,13 @@
 command_id: 7D4.7DC.220101
 test_cases:
 - expected_values:
+    SFHEV_MDPS_MOTOR_CURRENT: 18
+  response: |-
+    7DC1017620101FFF800
+    7DC2100898715118EFF
+    7DC22FC1204002E1010
+    7DC231C1100AAAAAAAA
+- expected_values:
     SFHEV_MDPS_MOTOR_CURRENT: 0
   response: |-
     7DC1017620101FFF800

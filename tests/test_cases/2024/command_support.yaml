@@ -85,6 +85,7 @@ supported_commands_by_ecu:
   - 7E0.010D:VSS
   - 7E0.010F:IAT
   - 7E0.0110:MAF
+  - 7E0.0111:TP
   - 7E0.012F:FLI
   - 7E0.0131:CLR_DIST
   - 7E0.0133:BARO
@@ -92,6 +93,7 @@ supported_commands_by_ecu:
   - 7E0.0142:VPWR
   - 7E0.0143:LOAD_ABS
   - 7E0.0144:EQ_RAT
+  - 7E0.0147:TP_B
   - 7E0.019D:FUEL_RATE_ALT,VFUEL_RATE
   - 7E0.019E:EXH_RATE
   - 7E0.01A6:ODO
